@@ -1,6 +1,6 @@
 # k-perf-symbols
 
-K1195 · 采样地址映射 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1195 · 采样地址映射 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 采样地址符号化映射器，将指令指针（IP）匹配至有序半开函数区间 [start, end) 并返回函数 ID 与函数内偏移。
 
@@ -11,7 +11,7 @@ K1195 · 采样地址映射 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import perf_symbols;`：
 
 ```sh
-k add kense-labs/k-perf-symbols --version "^0.1.0"
+k add kense-labs/k-perf-symbols --version "^0.1.1"
 k lock
 k audit
 ```
