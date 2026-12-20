@@ -1,0 +1,8 @@
+{
+  "scope": "采样地址符号化映射器，将指令指针（IP）匹配至有序半开函数区间 [start, end) 并返回函数 ID 与函数内偏移。",
+  "domain": "采样 IP 跨 2 个函数半开区间与未映射空洞共 24 组地址符号化验证。",
+  "mutant": [
+    "        if ip >= t.starts[i] && ip < t.ends[i] {",
+    "        if ip >= t.starts[i] && ip <= t.ends[i] {"
+  ]
+}
