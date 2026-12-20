@@ -9,5 +9,7 @@ fn main() {
     let end = perf_symbols::symbolize(t, 4160);
     assert(!end.ok && end.rc == 2);
     assert(perf_symbols::symbols_diagnostic(end.rc) == "sampled IP does not map to any known function");
+    let e1 = perf_symbols::symbolize(t, -1);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
