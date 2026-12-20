@@ -1,4 +1,4 @@
-namespace core;
+namespace perf_symbols_core;
 
 import std;
 

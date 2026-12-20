@@ -1,7 +1,7 @@
 namespace perf_symbols;
 
 import std;
-import .internal.core;
+import .internal.perf_symbols_core;
 
 struct SymTable {
     count:    i64    = 2,
@@ -24,7 +24,7 @@ fn symbols_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn symbolize(t: const SymTable&, ip: i64) -> SymbolizedIp {
-    if !core::ip_valid(ip) {
+    if !perf_symbols_core::ip_valid(ip) {
         return SymbolizedIp { ok: false, rc: 1, .. };
     }
     for i in 0..t.count {
